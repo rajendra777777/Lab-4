@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise-9</title>
+</head>
+
+<body>
+    <input type="number" name="" id="input" placeholder="Please Enter a number">
+    <button onclick="enter()" class="buttton">Enter</button>
+
+    <p id="output"></p>
+
+    <script>
+        function enter() {
+            let input = document.getElementById("input").value
+
+            if (input === '') {
+    document.getElementById('output').innerText = "Please enter a number."
+
+            } else {
+                document.getElementById('output').innerText = `Your input number is ${input}`
+
+            }
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

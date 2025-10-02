@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise-10</title>
+</head>
+
+<body>
+    <h1>This is a square function</h1>
+    <input id="input" type="number" placeholder="Please Enter a number">
+    <button onclick="handleEnter()">Enter</button>
+    <div id="square"></div>
+
+
+    <script>
+
+         function enter(num1st) {
+      function inner() {
+        const result = num1st * num1st; 
+        document.getElementById('square').innerText =
+          `The square of ${num1st} is ${result}`;
+        return result;
+      }
+      return inner;
+    }
+
+
+
+    function handleEnter() {
+      const raw = document.getElementById('input').value;
+      const num1st = Number(raw);
+
+      if (raw === "" || Number.isNaN(num1st)) {
+        document.getElementById('square').innerText = "Please enter a valid number.";
+        return;
+      }
+
+      const firstcall = enter(num1st); 
+      firstcall();                     
+    }
+
+
+    </script>
+</body>
+
+</html>
